@@ -22,6 +22,11 @@ data's power units. Using the January–July hourly 95th-percentile
 threshold, it detected **19 of 21** peak days, with six false alarms
 and a peak-day F1 of **0.826**.
 
+![Observed and predicted mean power by week](assets/observed-vs-predicted.png)
+
+Both series use the observed 45-day mean as the index baseline (100).
+The last bin covers three days.
+
 ## Getting Started
 
 Use Python 3.12 and obtain the competition's Task 5 resource optimization
